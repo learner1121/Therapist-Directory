@@ -1,8 +1,8 @@
 const express = require('express');
-const {getTherapist,addMany} = require("../controllers/therapistControllers");
+const {getTherapist,addOne} = require("../controllers/therapistControllers");
 
 const router = express.Router();
 
-router.post("/add-multiple",addMany);
-router.get("/therapist",getTherapist);
+router.post("/addOne",addOne);
+router.get("/",getTherapist);
 module.exports = router;
